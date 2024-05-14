@@ -1,1 +1,1 @@
-[Docker basics](https://github.com/KeanutLS/project/wiki/Docker-basics)
+[Docker basics](https://github.com/KeanutLS/project/wiki/Docker)
