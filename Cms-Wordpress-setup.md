@@ -13,37 +13,37 @@ Maak een nieuwe map op je computer waar je je WordPress-bestand wilt opslaan.
 Open je tekseditor (in dit geval Visual Studio Code).
 Kopieer en plak de volgende code in het bestand:
 
-`version: '3.3'
+``version: '3.3'`
 
-services:
-  wordpress:
-    depends_on:
-      - db
-    image: wordpress:latest
-    volumes:
-      - wordpress_files:/var/www/html
-    ports:
-      - "80:80"
-    restart: always
-    environment:
-      WORDPRESS_DB_HOST: db:3306
-      WORDPRESS_DB_USER: wordpress
-      WORDPRESS_DB_PASSWORD: my_wordpress_db_password
-      WORDPRESS_DB_NAME: wordpress
+`services:`
+  `wordpress:`
+    `depends_on:`
+      `- db`
+    `image: wordpress:latest`
+    `volumes:`
+      `- wordpress_files:/var/www/html`
+    `ports:`
+      `- "80:80"`
+    `restart: always`
+    `environment:`
+      `WORDPRESS_DB_HOST: db:3306`
+      `WORDPRESS_DB_USER: wordpress`
+      `WORDPRESS_DB_PASSWORD: my_wordpress_db_password`
+      `WORDPRESS_DB_NAME: wordpress`
 
-  db:
-    image: mysql:5.7
-    volumes:
-      - db_data:/var/lib/mysql
-    restart: always
-    environment:
-      MYSQL_ROOT_PASSWORD: my_db_root_password
-      MYSQL_DATABASE: wordpress
-      MYSQL_USER: wordpress
-      MYSQL_PASSWORD: my_wordpress_db_password
-volumes:
-  wordpress_files:
-  db_data:`
+  `db:`
+    `image: mysql:5.7`
+    `volumes:`
+      `- db_data:/var/lib/mysql`
+    `restart: always`
+    `environment:`
+      `MYSQL_ROOT_PASSWORD: my_db_root_password`
+      `MYSQL_DATABASE: wordpress`
+      `MYSQL_USER: wordpress`
+      `MYSQL_PASSWORD: my_wordpress_db_password`
+`volumes:`
+  `wordpress_files:`
+  `db_data:``
 
 Vervang je_wachtwoord, wordpress_wachtwoord en wordpress_user door de gewenste wachtwoorden en gebruikersnaam.
 
