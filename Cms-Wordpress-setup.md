@@ -1,6 +1,7 @@
 # Wordpress
-
+Ik heb deze CMS gekozen omdat ik al eerder van wordpress gehoord had en niet van de anderen.
 ### WordPress is een tool waarmee je gemakkelijk websites kunt maken en beheren. Hier handleiding om WordPress te installeren en te gebruiken via Docker:
+
 
 * Stap 1: Download en installeer Docker
 Ga naar de Docker-website: [docker.com](docker.com) en download Docker.
@@ -13,7 +14,9 @@ Maak een nieuwe map op je computer waar je je WordPress-bestand wilt opslaan.
 Open je tekseditor (in dit geval Visual Studio Code).
 Kopieer en plak de volgende code in het bestand:
 
-`version: '3.3'
+version: '3.3'
+
+### version: '3.3'
 
 services:
   wordpress:
@@ -43,9 +46,9 @@ services:
       MYSQL_PASSWORD: my_wordpress_db_password
 volumes:
   wordpress_files:
-  db_data:`
+  db_data:
 
-Vervang je_wachtwoord, wordpress_wachtwoord en wordpress_user door de gewenste wachtwoorden en gebruikersnaam.
+Vergeet zeker je wachtwoord en gebruikersnaam niet te veranderen!
 
 
 
