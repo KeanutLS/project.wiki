@@ -78,7 +78,7 @@ om aan je site te beginnen klik je op de naam van je site als je op het dashboar
 
 ![WordPress Site](https://github.com/KeanutLS/project/assets/114578445/429881ef-5e10-4d25-aa0b-79890e49d7e6)
 
-Dit kan via al voorafgemaakt blokken of je kan je eigen HTML schrijven. Dit heb ik gedaan omdat ik het zo altijd al heb gedaan.
+Dit kan via al voorafgemaakt blokken of je kan je eigen HTML en css schrijven. Dit heb ik gedaan omdat ik het zo altijd al heb gedaan.
 
 Dit is het einde van de tutorial over hoe je je eigen site kan maken via WordPress.
 
