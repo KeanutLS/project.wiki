@@ -16,8 +16,6 @@ Kopieer en plak de volgende code in het bestand:
 
 version: '3.3'
 
-### version: '3.3'
-
 services:
   wordpress:
     depends_on:
