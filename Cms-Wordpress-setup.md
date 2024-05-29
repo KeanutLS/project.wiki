@@ -13,8 +13,7 @@ Maak een nieuwe map op je computer waar je je WordPress-bestand wilt opslaan.
 * Stap 3: Maak een bestand genaamd docker-compose.yml
 Open je tekseditor (in dit geval Visual Studio Code).
 Kopieer en plak de volgende code in het bestand:
-
-version: '3.3'
+`version: '3.3'
 
 services:
   wordpress:
@@ -44,7 +43,7 @@ services:
       MYSQL_PASSWORD: my_wordpress_db_password
 volumes:
   wordpress_files:
-  db_data:
+  db_data:`
 
 Vergeet zeker je wachtwoord en gebruikersnaam niet te veranderen!
 
