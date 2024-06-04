@@ -76,6 +76,6 @@ voer nu je gegevens in in het authentication tab.
 nu je ingelogt hebt, kan je via javascript je eigen database beheren, klik op Create New Playground
 ![image](https://github.com/KeanutLS/project/assets/114578445/686fefd3-7308-434d-a696-6497b589b10a)
 
-Hier zie je de MongoDb template zelf, je kan de documentatie vinden op [// https://www.mongodb.com/docs/mongodb-vscode/playgrounds/](// https://www.mongodb.com/docs/mongodb-vscode/playgrounds/)
+Hier zie je de MongoDb template zelf, je kan de documentatie vinden [hier](https://www.mongodb.com/docs/mongodb-vscode/playgrounds/) vinden
 
 # Einde turial
