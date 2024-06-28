@@ -1,4 +1,4 @@
-# In this wiki I will be giving tutorials about the Titles you'll see
+# In this wiki I will be giving tutorials about the titles you'll see
 
 
 ### [Docker basics](https://github.com/KeanutLS/project/wiki/Docker)
