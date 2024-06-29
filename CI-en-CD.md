@@ -9,3 +9,37 @@
 * [Docker Desktop](https://docs.docker.com/get-docker/).
 * [Git Client](https://git-scm.com/downloads).
 * Een IDE zoals [Visual Studio Code](https://code.visualstudio.com/).
+
+# Stap 1: Clone de repository:
+### Ga naar je terminal (in dit geval PowerShell) en voer het volgende commando uit:
+`git clone https://github.com/docker/getting-started-app.git
+`
+# Stap 2: Maak een nieuwe Dockerfile:
+### Navigeer naar de getting-started-app directory:
+### Maak een nieuwe DockerFile (dit kan ook via de File Explorer) 
+`New-Item -Path . -Name "Dockerfile" -ItemType "file"
+`
+### Open de Dockerfile in je text editor en voeg de volgende inhoud toe:
+```yaml
+FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN yarn install --production
+CMD ["node", "src/index.js"]
+EXPOSE 3000
+```
+# Stap 3: build de Docker Container:
+`docker build -t getting-started .
+`
+# Stap 4: Run de Docker Container:
+### Run de container met het docker run commando:
+`docker run -dp 127.0.0.1:3000:3000 getting-started
+`
+# Stap 5: Kijk na of de app draait:
+### Ga naar [Localhost:3000](http://localhost:3000/) en probeer items toe te voegen, als dit werkt heb je tot nu toe alles goed gedaan.
+# Stap 6: Kijk na of de container draait:
+`docker ps
+`
+### je zou dit moeten zien staan dan 
+![image](https://github.com/KeanutLS/project/assets/114578445/df887014-a693-45fc-b8f1-2d25fa74b70a)
+
