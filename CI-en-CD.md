@@ -41,6 +41,6 @@ EXPOSE 3000
 ### Gebruik dit commando:
 `docker ps
 `
-### je zou dit moeten zien staan dan 
+### je zou dit moeten zien staan dan.
 ![image](https://github.com/KeanutLS/project/assets/114578445/df887014-a693-45fc-b8f1-2d25fa74b70a)
 
