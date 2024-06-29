@@ -38,6 +38,7 @@ EXPOSE 3000
 # Stap 5: Kijk na of de app draait:
 ### Ga naar [Localhost:3000](http://localhost:3000/) en probeer items toe te voegen, als dit werkt heb je tot nu toe alles goed gedaan.
 # Stap 6: Kijk na of de container draait:
+### Gebruik dit commando:
 `docker ps
 `
 ### je zou dit moeten zien staan dan 
