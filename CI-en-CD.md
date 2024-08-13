@@ -44,3 +44,9 @@ EXPOSE 3000
 ### je zou dit moeten zien staan dan.
 ![image](https://github.com/KeanutLS/project/assets/114578445/df887014-a693-45fc-b8f1-2d25fa74b70a)
 
+# Stap 7: Publiceren van Docker-images naar Docker Hub en GitHub Packages
+
+## Publiceren naar Docker Hub:
+### Maak een workflow bestand .github/workflows/docker-publish.yml met de volgende inhoud:
+
+kopieer de code van de file
