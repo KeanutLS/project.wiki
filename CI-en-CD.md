@@ -50,3 +50,6 @@ EXPOSE 3000
 ### Maak een workflow bestand .github/workflows/docker-publish.yml
 
 kopieer de code van de [file](https://github.com/KeanutLS/project/blob/main/.github/workflows/docker-image.yml) en plak deze in het bestand, als je nu iets zou pushen in je repository en je kijkt naar de action tab van je github repository dan zou je je workflow vinden
+
+![image](https://github.com/user-attachments/assets/3b0bdbd1-5039-4b4e-809f-a1f044dab901)
+
