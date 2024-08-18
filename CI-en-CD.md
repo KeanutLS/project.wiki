@@ -46,7 +46,7 @@ EXPOSE 3000
 
 # Stap 7: Publiceren van Docker-images naar Docker Hub en GitHub Packages
 
-## Publiceren naar Docker Hub:
-### Maak een workflow bestand .github/workflows/docker-publish.yml met de volgende inhoud:
+## Publiceren naar github packages:
+### Maak een workflow bestand .github/workflows/docker-publish.yml
 
-kopieer de code van de [file](https://github.com/KeanutLS/project/blob/main/.github/workflows/docker-image.yml) en plak deze in het bestand, gebruik wel de juiste informatie zoals jou docker gebruikersnaam en wachtwoord, jou image, etc.
+kopieer de code van de [file](https://github.com/KeanutLS/project/blob/main/.github/workflows/docker-image.yml) en plak deze in het bestand, als je nu iets zou pushen in je repository en je kijkt naar de action tab van je github repository dan zou je je workflow vinden
